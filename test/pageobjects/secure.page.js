@@ -1,15 +1,9 @@
 import { $ } from '@wdio/globals'
 import Page from './page.js';
 
-/**
- * sub page containing specific selectors and methods for a specific page
- */
 class SecurePage extends Page {
-    /**
-     * define selectors using getter methods
-     */
+
     get dashboardExpect () {
-        // return $('#infolabel-r13__label');
         return $('[data-testid="vert-nav-dashboard"]');
     }
 
