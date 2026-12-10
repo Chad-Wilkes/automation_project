@@ -1,7 +1,7 @@
 import { $ } from '@wdio/globals'
-import Page from './page.js';
+import BasePage from './base.js';
 
-class SecurePage extends Page {
+class ExpectPage extends BasePage {
 
     get dashboardExpect () {
         return $('[data-testid="vert-nav-dashboard"]');
@@ -36,4 +36,4 @@ class SecurePage extends Page {
     }
 }
 
-export default new SecurePage();
+export default new ExpectPage();
